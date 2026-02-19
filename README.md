@@ -1,6 +1,15 @@
-# 💫 About Me:
-🚀 Full-stack MERN dev (TS + Next.js)<br>💬 Real-time apps with WebSockets<br>🧠 Strong DSA mindset<br>🎓 18-year-old student + builder<br>⚡ Turning ideas into clean, scalable code.
+ 💫 About Me:
+🚀 Full-stack MERN developer (TypeScript + Next.js)  
+🧠 Strong DSA mindset — I don’t just code, I optimize  
+🌐 Linux networking tinkerer — DNS, traffic inspection, packet analysis  
+📡 Real-time systems with WebSockets & scalable backends  
+🐧 Arch Linux user btw (I like my systems fast and my configs manual)  
+🎓 19-year-old student + builder shipping cool stuff  
+⚡ Turning caffeine into clean, production-ready code  
 
+> “If it works… I still refactor it.”
+
+---
 
 ## 🌐 Socials:
 
@@ -8,6 +17,16 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhargav-chakravarthy-b919b6240/)
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@astroboy1629)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sujaybhargav4@gmail.com)
+
+---
+
+# 🧠 Currently Leveling Up:
+- ⚙️ Deep diving into Linux networking internals  
+- 🔍 Advanced traffic analysis with Wireshark  
+- 🚀 System design for high-scale real-time apps  
+- 🐳 Containerized deployments with Docker + K8s  
+- ☁️ Cloud & edge performance tuning  
+
 
 
 # 💻 Tech Stack:

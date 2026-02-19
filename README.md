@@ -1,4 +1,5 @@
  💫 About Me:
+ 
 🚀 Full-stack MERN developer (TypeScript + Next.js)  
 🧠 Strong DSA mindset — I don’t just code, I optimize  
 🌐 Linux networking tinkerer — DNS, traffic inspection, packet analysis  
